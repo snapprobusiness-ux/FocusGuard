@@ -17,4 +17,4 @@ Regain-inspired personal Android app (Kotlin + Jetpack Compose) with:
 App ke **Blocks** tab me upar 3 buttons diye gaye hain:
 1. **Accessibility** -> Installed Apps -> **FocusGuard Blocker** -> ON karein.
 2. **Usage Access** -> **FocusGuard** -> Allow karein.
-3. **Device Admin** -> Strict Mode ke liye Activate karein.
+3. **Device Admin** -> Strict Mode ke liye Activate karein
