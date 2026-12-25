@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="accessibility_service_desc">Detects and blocks YouTube Shorts, Instagram Reels, Facebook Reels, Snapchat Spotlight, and enforces daily app limits.</string>
+    <string name="device_admin_desc">Prevents uninstalling FocusGuard while Strict Mode is active.</string>
+</resources>
